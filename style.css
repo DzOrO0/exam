@@ -1,0 +1,18 @@
+body{
+margin: 0;
+  padding: 0;
+}
+
+button{
+    background-color: aquamarine;
+}
+
+
+.carousel-inner {
+  height: 89vh;   /* 60% of screen height */
+}
+
+.carousel-inner img {
+  height: 100%;
+  object-fit: cover; /* fill without stretching */
+}
